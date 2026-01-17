@@ -1,0 +1,244 @@
+/* General */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #f6d5f7, #fbe9d7);
+}
+
+header {
+    background: linear-gradient(135deg, #ff6a95, #ff9f5a);
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.search-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    border: 2px solid #ff6a95;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    background-color: #ff6a95;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #ff3d75;
+}
+
+
+
+.container {
+    display: flex;               /* Puts blog cards horizontally */
+    justify-content: center;     /* Centers them */
+    align-items: flex-start;
+    gap: 25px;                   /* Space between cards */
+    flex-wrap: wrap;             /* Allows wrapping on small screens */
+    padding: 20px;
+}
+
+/* Blog Cards on Main Page */
+.blog-card {
+    width: 280px;                     /* Slightly wider for better layout */
+    background: #ffffff;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    border: 2px solid #ffd1dc;  
+        /* Soft pink border */
+}
+
+.blog-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-color: #ff6a95;           /* Border becomes darker on hover */
+}
+
+.blog-card img {
+    width: 100%;
+    height: 160px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);   /* Soft shadow on image */
+}
+
+.blog-card h2 {
+    font-size: 20px;
+    margin: 10px 0 5px;
+    color: #ff5680;                  
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+.post-img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+
+.styled-para {
+    background: linear-gradient(135deg, #ffb7d5, #b5e8ff);
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.comments {
+    margin-top: 25px;
+    background: #ffe5ec;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.comments input, 
+.comments textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ff9fbc;
+    border-radius: 10px;
+}
+
+.comments button {
+    background: linear-gradient(135deg, #ff6a95, #ff9f5a);
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.comment-item {
+    background: white;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.write-container {
+    width: 70%;
+    margin: auto;
+    background: #fff5fa;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.write-container input,
+.write-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 2px solid #ffbdd1;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.write-container textarea {
+    height: 200px;
+    resize: none;
+}
+
+.write-container button {
+    background: #ff6a95;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.write-container button:hover {
+    transform: scale(1.05);
+    background: #ff3d75;
+}
+
+.upload-label {
+    font-weight: bold;
+    color: #ff3d75;
+}
+
+
+.write-blog-box {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.write-blog-box button {
+    background: #ff6a95;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.write-blog-box button:hover {
+    background: #ff3d75;
+    transform: scale(1.05);
+}
+
+
+.delete-btn {
+    background: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.comment {
+    background: #f3f3f3;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    position: relative;
+}
+
+.delete-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    color: red;
+    background: none;
+    border: none;
+}
+

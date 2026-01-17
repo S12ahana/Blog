@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write a Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Write Your Blog </h1>
+</header>
+
+<div class="write-container">
+
+    <input type="text" id="blogTitle" placeholder="Enter Blog Title">
+
+    <textarea id="blogContent" placeholder="Write your blog content here..."></textarea>
+
+    <label class="upload-label">Upload Blog Image:</label>
+    <input type="file" id="blogImage">
+
+    <button onclick="saveBlog()">Publish Blog</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
